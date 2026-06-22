@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protein Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#1f2937;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+    color:#16a34a;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#374151;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#16a34a;
+}
+
+/* Hero */
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 8%;
+    gap:50px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero-content span{
+    color:#16a34a;
+}
+
+.hero-content p{
+    color:#6b7280;
+    font-size:1.1rem;
+    margin-bottom:30px;
+    max-width:550px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 32px;
+    background:#16a34a;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#15803d;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* Products */
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+}
+
+.products{
+    padding:80px 8%;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#16a34a;
+    font-size:1.2rem;
+    font-weight:700;
+    margin:12px 0;
+}
+
+.buy-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#16a34a;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* Features */
+.features{
+    padding:80px 8%;
+    background:white;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    text-align:center;
+    padding:30px;
+    border-radius:18px;
+    background:#f8fafc;
+}
+
+.feature h3{
+    margin:15px 0;
+    color:#16a34a;
+}
+
+/* CTA */
+.cta{
+    margin:80px 8%;
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+    color:white;
+    text-align:center;
+    padding:70px 30px;
+    border-radius:25px;
+}
+
+.cta h2{
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.cta p{
+    margin-bottom:25px;
+}
+
+.cta a{
+    background:white;
+    color:#16a34a;
+}
+
+/* Footer */
+footer{
+    background:#111827;
+    color:#d1d5db;
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+}
+
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:50px;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">ProteinStore</div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Nutrition</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Fuel Your <span>Fitness Journey</span></h1>
+        <p>
+            Premium protein powders, supplements, and nutrition products
+            trusted by athletes and fitness enthusiasts worldwide.
+        </p>
+        <a href="#" class="btn">Shop Now</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=80" alt="Protein Supplement">
+    </div>
+</section>
+
+<section class="products">
+    <h2 class="section-title">Best Sellers</h2>
+
+    <div class="product-grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=800&q=80" alt="">
+            <div class="card-content">
+                <h3>Whey Protein</h3>
+                <p>Fast-absorbing protein for muscle recovery.</p>
+                <div class="price">$49.99</div>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611078489935-0cb964de46d6?auto=format&fit=crop&w=800&q=80" alt="">
+            <div class="card-content">
+                <h3>Mass Gainer</h3>
+                <p>High-calorie formula for healthy weight gain.</p>
+                <div class="price">$59.99</div>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=800&q=80" alt="">
+            <div class="card-content">
+                <h3>Plant Protein</h3>
+                <p>100% vegan protein blend with great taste.</p>
+                <div class="price">$44.99</div>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="features">
+    <h2 class="section-title">Why Choose Us?</h2>
+
+    <div class="feature-grid">
+        <div class="feature">
+            <h3>Premium Quality</h3>
+            <p>Lab-tested supplements with trusted ingredients.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Fast Delivery</h3>
+            <p>Quick shipping across the country.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Secure Payments</h3>
+            <p>Safe and encrypted checkout experience.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Ready to Build Muscle?</h2>
+    <p>Get exclusive offers and discounts on top protein brands.</p>
+    <a href="#" class="btn">Start Shopping</a>
+</section>
+
+<footer>
+    © 2026 ProteinStore. All Rights Reserved.
+</footer>
+
+</body>
+</html>
